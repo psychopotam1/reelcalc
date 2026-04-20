@@ -16,7 +16,7 @@ class FilmFootageCalculatorApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Film Footage Calculator',
+      title: 'ReelCalc',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         brightness: Brightness.dark,
@@ -318,7 +318,7 @@ class _FilmCalculatorScreenState extends State<FilmCalculatorScreen> {
       )
           : null,
       appBar: AppBar(
-        title: const Text('Film Footage Calculator'),
+        title: const Text('ReelCalc'),
         centerTitle: true,
         backgroundColor: Colors.transparent,
       ),
